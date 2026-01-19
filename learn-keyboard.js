@@ -54,11 +54,9 @@
 	}
 
 	E["Left hand, bottom row"] = IndividualChords(['S','K','W','R'])
-	E["Right hand, bottom row"] = IndividualChords(['-S','-G','-B','-R'])
+	E["Right hand, bottom row"] = IndividualChords(['-Z', '-S','-G','-B','-R'])
 	E["Left hand, top row"] = IndividualChords(['S','T','P','H'])
-	E["Right hand, top row"] = IndividualChords(['-F','-P','-L','-T'])
-	E["Right hand, full bottom row"] = IndividualChords(['-Z','-S','-G','-B','-R'])
-	E["Right hand, full top row"] = IndividualChords(['-F','-P','-L','-T','-D'])
+	E["Right hand, top row"] = IndividualChords(['-F','-P','-L','-T', '-D'])
 	E["Vowels"] = IndividualChords(['A','O','E','U'])
 	// E['"Long" vowels'] = IndividualChords(['AEU','OEU','AOE','AOU','AOEU'])
 	// E["Diphthongs and Disambiguators"] = IndividualChords(['AO','OE','AE','OU','AU'])
